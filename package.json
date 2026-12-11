@@ -1,0 +1,18 @@
+{
+  "name": "grist-cli",
+  "version": "0.1.0",
+  "description": "JSON-on-stdin commands for Grist records",
+  "license": "Apache-2.0",
+  "bin": {
+    "grist-cli": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "grist-api": "0.1.7"
+  }
+}
