@@ -33,5 +33,10 @@
           };
         };
       });
+      devShells = each (pkgs: {
+        default = pkgs.mkShell {
+          packages = [ pkgs.nodejs ];
+        };
+      });
     };
 }
